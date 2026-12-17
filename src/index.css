@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap');
+@import "tailwindcss";
+
+@theme { --font-sans: "DM Sans", Arial, sans-serif; --font-display: Georgia, serif; }
+
+/* Brand palette bridge while the existing Tailwind layout is refactored into semantic tokens. */
+@layer base {
+  body { background: #f8f7f5; color: #161616; }
+  #top { padding-top: 160px !important; }
+  nav.fixed { width: 100% !important; padding-inline: 24px; }
+  @media (max-width: 760px) { nav.fixed { padding-inline: 17px; } }
+}
+
+@layer utilities {
+  [class*="bg-[#194b44]"], [class*="bg-[#1b4942]"], [class*="bg-[#1d5149]"] { background-color: #161616 !important; }
+  [class*="bg-[#f6f5f1]"], [class*="bg-[#fbfbf7]"], [class*="bg-[#fcfcf7]"], [class*="bg-[#fffefa]"] { background-color: #f8f7f5 !important; }
+  [class*="bg-[#e7ede3]"], [class*="bg-[#e0f0c4]"], [class*="bg-[#e2f0dd]"], [class*="bg-[#e2f1d9]"], [class*="bg-[#f2f4ed]"], [class*="bg-[#f2f5ef]"] { background-color: #fff0dc !important; }
+  [class*="bg-[#bfe2d1]"], [class*="bg-[#d4eaa2]"] { background-color: #ffb45d !important; }
+  [class*="bg-[#c1e363]"], [class*="bg-[#c4e66a]"] { background-color: #f58212 !important; }
+  [class*="text-[#367b69]"], [class*="text-[#307264]"], [class*="text-[#327361]"], [class*="text-[#226354]"] { color: #e87500 !important; }
+  [class*="text-[#1b2928]"], [class*="text-[#274c45]"], [class*="text-[#315d44]"] { color: #161616 !important; }
+  [class*="text-[#536361]"], [class*="text-[#5b6a67]"], [class*="text-[#5f6e69]"], [class*="text-[#61706b]"], [class*="text-[#66736f]"], [class*="text-[#687771]"], [class*="text-[#697774]"], [class*="text-[#6b7874]"], [class*="text-[#75817d]"], [class*="text-[#77837f]"], [class*="text-[#84918d]"] { color: #68635f !important; }
+  [class*="text-[#acc5b1]"], [class*="text-[#b9d5c3]"], [class*="text-[#c0d3c8]"] { color: #d4d0cc !important; }
+  [class*="border-[#d8e0d8]"], [class*="border-[#dce4dc]"], [class*="border-[#dce5dc]"], [class*="border-[#dde2da]"], [class*="border-[#dfe6dc]"], [class*="border-[#e0e6dc]"], [class*="border-[#e5e9e1]"] { border-color: #e5dfd9 !important; }
+}
